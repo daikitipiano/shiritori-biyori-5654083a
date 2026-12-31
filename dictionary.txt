@@ -1,4 +1,4 @@
-JMdict © Electronic Dictionary Research and Development Group. Japanese readings selected, normalized, classified and supplemented for this game. Adapted category lists licensed CC BY-SA 3.0. https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+JMdict © Electronic Dictionary Research and Development Group. Japanese readings selected, normalized, classified and supplemented for this game. Adapted JMdict readings, spellings and category lists (including JMdict material in app/readingData.ts, app/kanjiData.ts and server/spellings.ts) licensed CC BY-SA 3.0. https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
 ELECTRONIC DICTIONARY RESEARCH AND DEVELOPMENT GROUP
 ====================================================
 
